@@ -1,0 +1,136 @@
+.footer {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  padding: 50px 20px 20px;
+  margin-top: 60px;
+  width: 100%;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer-section {
+  text-align: center;
+}
+
+.footer-section h3 {
+  font-size: 1.5em;
+  margin: 0 0 15px 0;
+  font-weight: 700;
+}
+
+.footer-section h4 {
+  font-size: 1.1em;
+  margin: 0 0 15px 0;
+  font-weight: 600;
+  color: #4CAF50;
+}
+
+.footer-section p {
+  margin: 8px 0;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.footer-section a {
+  color: #4CAF50;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.footer-section a:hover {
+  color: #45a049;
+  text-decoration: underline;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin: 8px 0;
+}
+
+.footer-section ul li a {
+  color: #4CAF50;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #45a049;
+  transform: translateX(5px);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  text-align: center;
+  opacity: 0.8;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 0.95em;
+}
+
+/* 📱 Мобильная версия */
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 15px 15px;
+  }
+
+  .footer-content {
+    gap: 25px;
+    margin-bottom: 20px;
+  }
+
+  .footer-section {
+    text-align: center;
+  }
+
+  .footer-section h3 {
+    font-size: 1.3em;
+  }
+
+  .footer-section h4 {
+    font-size: 1em;
+  }
+
+  .footer-section p {
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 20px 10px 10px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .footer-section h3 {
+    font-size: 1.2em;
+  }
+
+  .footer-section h4 {
+    font-size: 1em;
+  }
+
+  .footer-section p {
+    font-size: 0.85em;
+  }
+}

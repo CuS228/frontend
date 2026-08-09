@@ -1,0 +1,389 @@
+.comparison-page {
+  min-height: 100vh;
+  background: #f9f9f9;
+}
+
+.page-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.page-header h1 {
+  margin: 0 0 10px 0;
+  font-size: 2.5em;
+}
+
+.page-header p {
+  margin: 0;
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Таблица сравнения */
+.comparison-table-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #eee;
+}
+
+.comparison-header h2 {
+  margin: 0;
+  color: #333;
+  font-size: 1.8em;
+}
+
+.comparison-table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.comparison-table thead {
+  background: #f5f5f5;
+  border-bottom: 2px solid #ddd;
+}
+
+.comparison-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-right: 1px solid #eee;
+}
+
+.comparison-table th:first-child {
+  width: 200px;
+  background: #f9f9f9;
+  position: sticky;
+  left: 0;
+  z-index: 10;
+}
+
+.car-column {
+  min-width: 250px;
+}
+
+.car-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.comparison-photo {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: white;
+}
+
+.car-title h3 {
+  margin: 0;
+  font-size: 1.1em;
+  color: #333;
+}
+
+.car-title p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #999;
+}
+
+.car-header .btn-delete {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 0.8em;
+}
+
+.comparison-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  border-right: 1px solid #eee;
+}
+
+.comparison-table td:first-child {
+  background: #f9f9f9;
+  font-weight: 600;
+  color: #555;
+  position: sticky;
+  left: 0;
+  z-index: 9;
+  width: 200px;
+}
+
+.spec-name {
+  text-align: left;
+}
+
+.price {
+  color: #e74c3c;
+  font-weight: 700;
+  font-size: 1.1em;
+}
+
+.price del {
+  color: #999;
+  font-size: 0.9em;
+  font-weight: 400;
+}
+
+.comparison-table tbody tr:hover {
+  background: #f9f9f9;
+}
+
+/* Добавление машин */
+.add-cars-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.add-cars-section h2 {
+  margin-top: 0;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 1.8em;
+}
+
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.car-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+  border: 3px solid transparent;
+  position: relative;
+}
+
+.car-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.car-card.selected {
+  border-color: #4CAF50;
+  background: #f0f8f0;
+}
+
+.car-photo {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  background: #f0f0f0;
+  overflow: hidden;
+}
+
+.car-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.car-card:hover .car-photo img {
+  transform: scale(1.05);
+}
+
+.no-photo {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0f0;
+  font-size: 3em;
+  color: #ccc;
+}
+
+.selected-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #4CAF50;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.9em;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.car-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.car-info h3 {
+  margin: 0;
+  font-size: 1.3em;
+  color: #333;
+}
+
+.car-info .year {
+  margin: 0;
+  color: #999;
+  font-size: 0.95em;
+}
+
+.car-info .price {
+  margin: 0;
+  font-size: 1.4em;
+  font-weight: 700;
+  color: #e74c3c;
+}
+
+.car-info .btn {
+  margin-top: auto;
+}
+
+.btn-primary {
+  background: #667eea;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #5568d3;
+}
+
+.btn-delete {
+  background: #f44336;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #da190b;
+}
+
+.btn-secondary {
+  background: #999;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #888;
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 0.9em;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+  font-size: 1.2em;
+}
+
+/* 📱 Мобильная версия */
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: 1.8em;
+  }
+
+  .comparison-table-section,
+  .add-cars-section {
+    padding: 20px;
+  }
+
+  .comparison-table th,
+  .comparison-table td {
+    padding: 10px;
+    font-size: 0.9em;
+  }
+
+  .car-column {
+    min-width: 150px;
+  }
+
+  .comparison-photo {
+    height: 80px;
+  }
+
+  .cars-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+  }
+
+  .car-photo {
+    height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-header {
+    padding: 40px 15px;
+  }
+
+  .page-header h1 {
+    font-size: 1.5em;
+  }
+
+  .container {
+    padding: 20px 10px;
+  }
+
+  .comparison-table-wrapper {
+    overflow-x: scroll;
+  }
+
+  .comparison-table th:first-child,
+  .comparison-table td:first-child {
+    width: 120px;
+  }
+
+  .cars-grid {
+    grid-template-columns: 1fr;
+  }
+}
